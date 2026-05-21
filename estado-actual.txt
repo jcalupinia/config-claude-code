@@ -1,0 +1,72 @@
+============================================================
+ ESTADO ACTUAL DE CLAUDE CODE - respaldo generado 2026-05-21
+============================================================
+
+### MARKETPLACES ###
+Configured marketplaces:
+
+  ❯ superpowers-marketplace
+    Source: GitHub (obra/superpowers-marketplace)
+
+  ❯ claude-plugins-official
+    Source: GitHub (anthropics/claude-plugins-official)
+
+  ❯ n8n-mcp-skills
+    Source: GitHub (czlonkowski/n8n-skills)
+
+  ❯ 365-skills
+    Source: GitHub (Agents365-ai/365-skills)
+
+
+### PLUGINS ###
+Installed plugins:
+
+  ❯ claude-md-management@claude-plugins-official
+    Version: 1.0.0
+    Scope: user
+    Status: ✔ enabled
+
+  ❯ context7@claude-plugins-official
+    Version: d68033bd1a25
+    Scope: user
+    Status: ✔ enabled
+
+  ❯ excalidraw@365-skills
+    Version: 1.0.0
+    Scope: user
+    Status: ✔ enabled
+
+  ❯ feature-dev@claude-plugins-official
+    Version: d68033bd1a25
+    Scope: user
+    Status: ✔ enabled
+
+  ❯ firecrawl@claude-plugins-official
+    Version: 1.0.8
+    Scope: user
+    Status: ✔ enabled
+
+  ❯ n8n-mcp-skills@n8n-mcp-skills
+    Version: 1.9.0
+    Scope: user
+    Status: ✔ enabled
+
+  ❯ playwright@claude-plugins-official
+    Version: d68033bd1a25
+    Scope: user
+    Status: ✔ enabled
+
+  ❯ serena@claude-plugins-official
+    Version: d68033bd1a25
+    Scope: user
+    Status: ✔ enabled
+
+  ❯ superpowers@superpowers-marketplace
+    Version: 5.1.0
+    Scope: user
+    Status: ✔ enabled
+
+
+### SKILLS LOCALES (~/.claude/skills/) ###
+frontend-design
+webapp-testing
